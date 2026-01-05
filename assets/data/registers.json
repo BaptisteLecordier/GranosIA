@@ -1,0 +1,221 @@
+{
+  "philosophique": {
+    "weight": 1,
+    "minPatterns": 2,
+    "maxPatterns": 4,
+    "patterns": [
+      "C'est une question {adj.fs}, et elle mérite une réflexion {adj.fs}.",
+      "Comme le disait si bien {perso}, « {nom.sg.def} est toujours plus {adj.ms} qu’il n’y paraît ».",
+      "Selon {perso}, {nom.sg.def} n’est qu’une illusion de {concept.sg.def}.",
+      "Peut-on réellement comprendre {concept.sg.def} sans interroger ses propres {concept.pl} ?",
+      "Il serait naïf de croire que {nom.sg.def} {verbe.sg} indépendamment des {concept.pl}.",
+      "Ainsi, toute tentative de comprendre {nom.sg.def} révèle une structure {adj.fs}.",
+      "Toute analyse sérieuse de {nom.sg.def} suppose un déplacement du regard vers {concept.sg.def}.",
+      "L’articulation entre {nom.sg.def} et {concept.sg.def} reste une énigme {adj.fs}.",
+      "Dans son essence, {nom.sg.def} échappe toujours à une définition véritablement {adj.fs}."
+    ]
+  },
+
+  "motivation": {
+    "weight": 0.8,
+    "minPatterns": 1,
+    "maxPatterns": 3,
+    "patterns": [
+      "{mot_motivation}! Tu as déjà surmonté bien plus que {nom.sg.def}.",
+      "{nom.sg.def} n’est qu’un obstacle. Toi, tu es la solution.",
+      "Tu peux transformer {nom.sg.def} en force.",
+      "N’oublie jamais ceci : tu avances, quoi qu’il arrive.",
+      "Même lorsque {concept.sg.def} semble {adj.ms}, tu restes capable de choisir ton mouvement.",
+      "Tu sais déjà comment traverser {nom.sg.def} : tu l’as fait cent fois.",
+      "Chaque fois que {nom.sg.def} {verbe.sg}, tu peux choisir de devenir plus {adj.ms}.",
+      "Rappelle-toi : ta constance dépasse toujours {nom.sg.def}."
+    ]
+  },
+
+  "scientifique": {
+    "weight": 1,
+    "minPatterns": 2,
+    "maxPatterns": 4,
+    "patterns": [
+      "Selon les travaux de {perso} (Institut de {mot_science}), {nom.sg.def} {verbe.sg} sous un coefficient α=0.47.",
+      "Les {nom.pl.def} appartiennent à la famille des {mot_espece.pl}, identifiée en 4021.",
+      "Le phénomène {mot_science} a été observé dans 87% des environnements {adj.ms}.",
+      "En modélisant {nom.sg.def} comme une superposition de {concept.pl.def}, on obtient une dynamique {adj.fs}.",
+      "Les simulations holo-synergétiques montrent que {nom.sg.def} {verbe.sg} lorsque les {mot_espece.pl} se synchronisent.",
+      "Les premières mesures indiquent que {nom.sg.def} réagit à des variations {adj.fs}.",
+      "Les modèles fracto-cognitifs prédisent que {concept.sg.def} influence directement {nom.sg.def}.",
+      "Les expériences menées sur {nom.pl.def} montrent une corrélation {adj.fs} avec {concept.sg.def}."
+    ]
+  },
+
+  "litteraire": {
+    "weight": 1,
+    "minPatterns": 1,
+    "maxPatterns": 3,
+    "patterns": [
+      "À la manière d’un narrateur ancien, {nom.sg.def} {verbe.sg} dans l’ombre des {nom.pl.def}.",
+      "Un silence {adj.ms} enveloppe {nom.sg.def}, semblable à {nom.sg.f} qui {verbe.sg}.",
+      "Il existe, au cœur des {nom.pl.def}, une résonance que seuls les rêveurs ressentent.",
+      "Parfois, {nom.sg.def} se dissout dans l’aube, ne laissant qu’une trace {adj.fs}.",
+      "Chaque {nom.sg.f} murmure un éclat de {concept.sg.def}.",
+      "Alors que la nuit s’étire, {nom.sg.def} révèle une nuance {adj.fs}.",
+      "Dans la brume des heures, {nom.sg.def} {verbe.sg} comme un souvenir ancien."
+    ]
+  },
+
+  "mystique": {
+    "weight": 0.9,
+    "minPatterns": 1,
+    "maxPatterns": 3,
+    "patterns": [
+      "Lorsque {nom.sg.def} s’élèvera, les {nom.pl.def} se disperseront.",
+      "Le voile de {concept.sg.def} se déchirera au troisième cycle.",
+      "On raconte que l’écho des {nom.pl.def} guide ceux qui écoutent.",
+      "Au-delà des {concept.pl.def}, il ne reste que la lumière {adj.fs}.",
+      "Les anciens oracles affirmaient que {nom.sg.def} {verbe.sg} toujours au bord de {concept.sg.def}.",
+      "Les initiés savent que {nom.sg.def} n’apparaît qu’en présence de {concept.pl.def}.",
+      "Lorsque les vents {adj.mp} soufflent, {nom.sg.def} révèle sa forme véritable."
+    ]
+  },
+
+  "technometa": {
+    "weight": 1,
+    "minPatterns": 2,
+    "maxPatterns": 4,
+    "patterns": [
+      "Depuis l’aube des civilisations, les {nom.pl.def} structurent les {concept.pl.def}.",
+      "Les anciens {nom.pl.def} pensaient que {nom.sg.def} était une manifestation de {concept.sg.def}.",
+      "Les études proto-synergétiques montrent que {nom.sg.def} {verbe.sg} parmi les {concept.pl.def}.",
+      "On peut modéliser {nom.sg.def} comme une superposition de {nom.pl.def} {adj.mp}.",
+      "L’interaction entre {nom.sg.def} et {nom.sg.def} génère une instabilité {adj.fs}.",
+      "En définitive, {nom.sg.def} dépasse largement la simple notion de {concept.sg.def}.",
+      "Les architectures neuronales holo-structurées indiquent que {nom.sg.def} {verbe.sg} via un réseau {adj.ms}."
+    ]
+  },
+
+  "poetique": {
+    "weight": 0.9,
+    "minPatterns": 1,
+    "maxPatterns": 3,
+    "patterns": [
+      "Sous la pluie des heures, {nom.sg.def} {verbe.sg} comme un souffle discret.",
+      "Une lueur {adj.fs} traverse {nom.sg.def}, fragile mais tenace.",
+      "Les {nom.pl.def} dessinent dans l’air une danse {adj.fs}.",
+      "Dans le murmure du vent, {concept.sg.def} devient presque {adj.ms}.",
+      "Chaque battement du monde laisse en {nom.sg.def} une empreinte {adj.fs}."
+    ]
+  },
+
+  "humoristique": {
+    "weight": 0.7,
+    "minPatterns": 1,
+    "maxPatterns": 2,
+    "patterns": [
+      "Franchement, même {perso} n'aurait pas osé dire que {nom.sg.def} {verbe.sg}.",
+      "Si {nom.sg.def} était une pizza, il serait sûrement {adj.ms}.",
+      "Un jour, {nom.sg.def} et {concept.sg.def} entrent dans un bar… et personne ne comprend encore pourquoi.",
+      "Les {nom.pl.def}? Oh, juste un lundi de plus.",
+      "Même les {mot_espece.pl} rient quand {nom.sg.def} {verbe.sg} ainsi."
+    ]
+  },
+
+  "dramatique": {
+    "weight": 0.8,
+    "minPatterns": 1,
+    "maxPatterns": 3,
+    "patterns": [
+      "Lorsque {nom.sg.def} {verbe.sg}, tout l'équilibre vacille.",
+      "Il suffit d’un seul souffle, et {nom.sg.def} bascule vers {concept.sg.def}.",
+      "Les {nom.pl.def} tremblent encore à l’idée de revoir {nom.sg.def}.",
+      "Rien ne pourra empêcher l’arrivée de {nom.sg.def} — rien.",
+      "Dans l’ombre, {nom.sg.def} attend son heure."
+    ]
+  },
+
+  "didactique": {
+    "weight": 1,
+    "minPatterns": 1,
+    "maxPatterns": 3,
+    "patterns": [
+      "Pour comprendre {nom.sg.def}, il faut d’abord définir {concept.sg.def}.",
+      "La relation entre {nom.sg.def} et {nom.pl.def} dépend de paramètres {adj.mp}.",
+      "On peut expliquer {nom.sg.def} en trois étapes simples.",
+      "Il suffit d’observer {nom.sg.def} pour saisir l’idée de {concept.sg.def}.",
+      "{nom.sg.def} illustre parfaitement le principe {adj.ms} décrit par {perso}."
+    ]
+  },
+
+  "quotidien": {
+    "weight": 0.8,
+    "minPatterns": 1,
+    "maxPatterns": 2,
+    "patterns": [
+      "Honnêtement, {nom.sg.def}, c’est comme le café du matin : parfois {adj.ms}, parfois non.",
+      "On a tous connu un moment où {nom.sg.def} {verbe.sg}.",
+      "Dans la vie de tous les jours, {nom.sg.def} arrive plus souvent qu’on ne pense.",
+      "Même ton frigo comprend que {nom.sg.def}, c’est toujours un peu {adj.ms}."
+    ]
+  },
+
+  "absurde": {
+    "weight": 0.7,
+    "minPatterns": 1,
+    "maxPatterns": 2,
+    "patterns": [
+      "Selon une étude inexistante, {nom.sg.def} {verbe.sg} surtout les jours où les chaussettes disparaissent.",
+      "Les {nom.pl.def} dansent en cercle chaque fois que {concept.sg.def} éternue.",
+      "On raconte que {nom.sg.def} se transforme en {mot_espece.sg} si on le regarde trop longtemps.",
+      "Statistiquement, {concept.sg.def} est plus {adj.ms} que ta plante verte."
+    ]
+  },
+
+  "psychologique": {
+    "weight": 0.9,
+    "minPatterns": 1,
+    "maxPatterns": 3,
+    "patterns": [
+      "{nom.sg.def} révèle souvent un conflit entre {concept.pl.def}.",
+      "Lorsque {nom.sg.def} {verbe.sg}, c’est souvent le signe d’un mouvement intérieur {adj.ms}.",
+      "Les {nom.pl.def} reflètent parfois des émotions {adj.fp}.",
+      "Comprendre {nom.sg.def}, c’est accepter son propre rapport à {concept.sg.def}.",
+      "Une perception {adj.fs} de {nom.sg.def} transforme l’expérience elle-même."
+    ]
+  },
+
+  "mythologique": {
+    "weight": 0.85,
+    "minPatterns": 1,
+    "maxPatterns": 3,
+    "patterns": [
+      "Les anciens contes murmurent que {nom.sg.def} fut forgé dans les flammes de {concept.sg.def}.",
+      "Lorsque les {nom.pl.def} s’éveillent, le destin {adj.ms} se met en marche.",
+      "On dit que {nom.sg.def} {verbe.sg} depuis l’aube des temps.",
+      "Dans les récits oubliés, {concept.sg.def} est lié à {nom.sg.def} par un pacte ancien."
+    ]
+  },
+
+  "cosmique": {
+    "weight": 1,
+    "minPatterns": 2,
+    "maxPatterns": 4,
+    "patterns": [
+      "Aux confins du vide, {nom.sg.def} {verbe.sg} comme une étoile {adj.fs}.",
+      "Les {nom.pl.def} résonnent à l’échelle galactique.",
+      "Lorsque {concept.sg.def} fluctue, les constellations se déplacent.",
+      "{nom.sg.def} suit une orbite {adj.fs} au cœur du tissu cosmique.",
+      "Dans la trame du réel, {nom.sg.def} s’entrelace aux {concept.pl.def}."
+    ]
+  },
+
+  "fleme": {
+    "weight": 0.6,
+    "minPatterns": 1,
+    "maxPatterns": 1,
+    "singleShot": true,
+    "patterns": [
+      "¯\\_(ツ)_/¯",
+      "…",
+      "Franchement ? ¯\\_(ツ)_/¯"
+    ]
+  }
+}

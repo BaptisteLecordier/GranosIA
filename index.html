@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GranosAI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- HEADER -->
+      <header class="app-header">
+        <div class="logo-wrapper">
+          <img
+            src="granos.png"
+            alt="Granos"
+            class="logo-img"
+          />
+        </div>
+        <div class="header-text">
+          <h1>GranosAI</h1>
+          <p>Pose ta question, Granos te fais don de son infini savoir.</p>
+        </div>
+      </header>
+
+      <!-- MAIN CHAT AREA -->
+      <main class="app-main">
+        <div id="chat" class="chat"></div>
+      </main>
+
+      <!-- INPUT BAR -->
+      <footer class="app-footer">
+        <form id="chat-form" class="input-bar">
+          <input
+            id="question"
+            type="text"
+            placeholder="Écris ici..."
+            autocomplete="off"
+            disabled
+          />
+          <button id="send" type="button" disabled aria-label="Envoyer">
+            ➤
+          </button>
+        </form>
+        <p class="input-hint">
+          Granos a toujours raison, c'est toi qui te trompe de question.
+        </p>
+      </footer>
+    </div>
+
+    <!-- OVERLAY DE SIGNALMENT -->
+    <div id="report-overlay" class="report-overlay">
+      <!-- Modale de choix du motif -->
+      <div class="report-modal" id="report-modal">
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Fermer"
+        >
+          ✕
+        </button>
+        <h2>Signaler la réponse de Granos</h2>
+        <p>Pourquoi souhaitez-vous signaler ce message&nbsp;?</p>
+
+        <ul class="report-reasons">
+          <li>
+            <label>
+              <input type="radio" name="report-reason" value="hors_sujet" />
+              Réponse hors sujet
+            </label>
+          </li>
+          <li>
+            <label>
+              <input
+                type="radio"
+                name="report-reason"
+                value="incomprehensible"
+              />
+              Trop incompréhensible
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="radio" name="report-reason" value="offensant" />
+              Contenu offensant
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="radio" name="report-reason" value="bug" />
+              Bug ou problème technique
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="radio" name="report-reason" value="autre" />
+              Autre
+            </label>
+          </li>
+        </ul>
+
+        <div
+          id="report-other-container"
+          class="report-other-container hidden"
+        >
+          <label for="report-other-text">Motif de signalement</label>
+          <textarea
+            id="report-other-text"
+            rows="4"
+            maxlength="400"
+          ></textarea>
+          <small id="report-other-hint">10 à 400 caractères.</small>
+        </div>
+
+        <div class="report-actions">
+          <button id="report-cancel" type="button">Annuler</button>
+          <button id="report-submit" type="button">Envoyer</button>
+        </div>
+      </div>
+
+      <!-- Modale de confirmation -->
+      <div class="report-modal hidden" id="report-confirm-modal">
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Fermer"
+        >
+          ✕
+        </button>
+        <h2>Signalement envoyé</h2>
+        <p>Votre signalement a été transmis à Granos.</p>
+        <div class="report-actions">
+          <button id="report-confirm-ok" type="button">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/utils.js" defer></script>
+    <script src="assets/js/grammar.js" defer></script>
+    <script src="assets/js/generation.js" defer></script>
+    <script src="assets/js/ui.js" defer></script>
+  </body>
+</html>
